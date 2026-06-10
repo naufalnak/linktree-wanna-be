@@ -9,8 +9,17 @@
 
 const projects = [
   {
-    title: "Food Tourism Assistant Indonesia",
+    title: "ServisYuk",
     tag: "Fullstack",
+    tagBg: "#00b4d8",
+    desc: "A multi-tenant vehicle repair shop management platform, the web app evolution of MORE (MoBo Repair). Built with a proper multi-tenant architecture: operators manage customers, vehicles, service orders, invoices, and digital payments, while customers can find workshops, book appointments, and track their order status in real time.",
+    chips: ["Next.js 15", "TypeScript", "Prisma", "Supabase", "NextAuth"],
+    href: "https://servisyuk.naufalandr.my.id/",
+    visible: true,
+  },
+  {
+    title: "Food Tourism Assistant Indonesia",
+    tag: "AI",
     tagBg: "#ffe94e",
     desc: "Streamlit-based app helping foreign tourists explore Indonesian culinary culture. Users upload food photos, a TFLite model identifies the dish, and an interactive chatbot explains ingredients, taste profile, and cultural context from a curated JSON database.",
     chips: ["Python", "Streamlit", "TFLite", "NumPy"],
@@ -23,15 +32,6 @@ const projects = [
     tagBg: "#d4f5d4",
     desc: "RESTful API backend for a web-based flight ticket booking system. Features authentication, input validation, media management, email notifications, and modular MVC architecture.",
     chips: ["Node.js", "Express", "PostgreSQL", "Prisma", "JWT"],
-    href: "https://github.com/yourname/#",
-    visible: true,
-  },
-  {
-    title: "MORE (Motor Mobil Repair)",
-    tag: "Android App",
-    tagBg: "#dff6ff",
-    desc: "Android mobile app for motherboard repair service management. Built after 7-day user research and usability testing, with a clean UI implemented in Jetpack Compose.",
-    chips: ["Kotlin", "Jetpack Compose", "MVVM", "Coroutines"],
     href: "https://github.com/yourname/#",
     visible: true,
   },
